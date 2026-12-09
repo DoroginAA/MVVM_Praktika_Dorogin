@@ -1,0 +1,26 @@
+﻿<UserControl x:Class="HomeLibrary.Views.BookEditView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel Margin="20" Width="400">
+        <TextBlock Text="{Binding Header}" FontSize="18" FontWeight="Bold" Margin="0,0,0,15"/>
+
+        <TextBlock Text="Название:"/>
+        <TextBox Text="{Binding Title, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Автор:"/>
+        <TextBox Text="{Binding Author, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Год:"/>
+        <TextBox Text="{Binding Year, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Страниц:"/>
+        <TextBox Text="{Binding Pages, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,10"/>
+
+        <CheckBox Content="Прочитана" IsChecked="{Binding IsRead}" Margin="0,0,0,15"/>
+
+        <StackPanel Orientation="Horizontal">
+            <Button Content="Сохранить" Command="{Binding SaveCommand}" Margin="0,0,10,0"/>
+            <Button Content="Назад" Command="{Binding BackCommand}"/>
+        </StackPanel>
+    </StackPanel>
+</UserControl>
