@@ -27,7 +27,6 @@
         <StackPanel Grid.Row="0" Orientation="Horizontal" Background="LightGray" Margin="0,0,0,5">
             <Button Content="← Назад" Command="{Binding NavigateBackCommand}" Margin="5"/>
             <Button Content="Список книг" Command="{Binding NavigateToBooksListCommand}" Margin="5"/>
-            <Button Content="Добавить книгу" Command="{Binding NavigateToAddBookCommand}" Margin="5"/>
         </StackPanel>
 
         <ContentControl Grid.Row="1" Content="{Binding CurrentViewModel}"/>
